@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduManage — School Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-mark">E</div><div><b>EduManage</b><small>School Portal</small></div></div>
+  <div class="school-label">MAIN MENU</div>
+  <nav id="nav">
+    <button class="nav-item active" data-page="dashboard"><span>▦</span> Dashboard</button>
+    <button class="nav-item" data-page="students"><span>♙</span> Students</button>
+    <button class="nav-item" data-page="teachers"><span>♧</span> Teachers</button>
+    <button class="nav-item" data-page="attendance"><span>◷</span> Attendance</button>
+    <button class="nav-item" data-page="fees"><span>₹</span> Fees & Payments</button>
+    <button class="nav-item" data-page="exams"><span>▤</span> Exams & Results</button>
+    <button class="nav-item" data-page="timetable"><span>▦</span> Timetable</button>
+    <button class="nav-item" data-page="notices"><span>◉</span> Notices</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="help-card"><div class="help-icon">✦</div><b>Need a hand?</b><p>Manage your school from one simple place.</p></div><div class="profile-mini"><div class="avatar purple">AD</div><div><b>Admin User</b><small>Super Administrator</small></div><span class="dots">•••</span></div></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="crumb">Pages <span>/</span> <b id="crumb">Dashboard</b></div><div class="top-actions"><div class="date-chip" id="today"></div><button class="icon-btn" title="Notifications">♧<i></i></button><div class="avatar purple">AD</div></div></header>
+<section class="content">
+  <div class="welcome-row"><div><p class="eyebrow" id="eyebrow">OVERVIEW</p><h1 id="pageTitle">Good morning, Admin <span>✦</span></h1><p class="sub" id="pageSub">Here’s what’s happening at your school today.</p></div><button class="primary-btn" id="quickAdd">＋ Add Student</button></div>
+  <div id="pageContent"></div>
+</section>
+</main>
+</div>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal"><div class="modal-head"><div><p class="eyebrow">RECORD DETAILS</p><h2 id="modalTitle">Add Student</h2></div><button class="close-btn" id="closeModal">×</button></div><form id="recordForm"><div id="formFields" class="form-grid"></div><div class="modal-actions"><button type="button" class="secondary-btn" id="cancelModal">Cancel</button><button class="primary-btn" type="submit">Save Record</button></div></form></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
